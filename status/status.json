@@ -1,0 +1,68 @@
+{
+  "host": "ibc-compute02.surrey.ac.uk",
+  "updated": "2026-12-22 15:59:15",
+  "machine": {
+    "cpus": 168,
+    "load_1_5_15": [
+      0.0,
+      0.0,
+      0.1
+    ],
+    "mem_available_GB": 117.3
+  },
+  "runs": {
+    "A": {
+      "label": "default physics: 4.70 eV, normal incidence (Chapter 5)",
+      "root": "/user/HS301/jb0143/TRIDYN/dyn_local_A",
+      "state": "running",
+      "exit_code": null,
+      "started": "2026-12-22 15:59:15",
+      "ended": null,
+      "command": "/usr/bin/python3 /user/HS301/jb0143/sindie/tridyn-reruns/run_dynamic_validation.py --tridyn /user/HS301/jb0143/TRIDYN/tridyn2022ll --root /user/HS301/jb0143/TRIDYN/dyn_local_A --threads 64 --schedule local --ions1 5.66e7",
+      "stages": [
+        {
+          "stage": "stage1",
+          "pseudo_ions": 56600000,
+          "finished": false
+        },
+        {
+          "stage": "stage2",
+          "pseudo_ions": 2200000,
+          "finished": false
+        },
+        {
+          "stage": "stage3",
+          "pseudo_ions": 2200000,
+          "finished": false
+        }
+      ]
+    },
+    "B": {
+      "label": "calibrated physics: 5.05 eV at 14.1 deg (Chapter 6)",
+      "root": "/user/HS301/jb0143/TRIDYN/dyn_local_B",
+      "state": "running",
+      "exit_code": null,
+      "started": "2026-12-22 15:59:15",
+      "ended": null,
+      "command": "/usr/bin/python3 /user/HS301/jb0143/sindie/tridyn-reruns/run_dynamic_validation.py --tridyn /user/HS301/jb0143/TRIDYN/tridyn2022ll --root /user/HS301/jb0143/TRIDYN/dyn_local_B --threads 64 --schedule local --ions1 5.66e7 --sbe 5.05 --angle 14.1",
+      "stages": [
+        {
+          "stage": "stage1",
+          "pseudo_ions": 56600000,
+          "finished": false
+        },
+        {
+          "stage": "stage2",
+          "pseudo_ions": 2200000,
+          "finished": false
+        },
+        {
+          "stage": "stage3",
+          "pseudo_ions": 2200000,
+          "finished": false
+        }
+      ]
+    }
+  },
+  "mode": "side by side"
+}

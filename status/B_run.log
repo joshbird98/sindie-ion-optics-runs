@@ -1,0 +1,2 @@
+
+[2026-12-22 15:59:15] /usr/bin/python3 /user/HS301/jb0143/sindie/tridyn-reruns/run_dynamic_validation.py --tridyn /user/HS301/jb0143/TRIDYN/tridyn2022ll --root /user/HS301/jb0143/TRIDYN/dyn_local_B --threads 64 --schedule local --ions1 5.66e7 --sbe 5.05 --angle 14.1
