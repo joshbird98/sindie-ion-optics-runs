@@ -1,14 +1,14 @@
 {
   "host": "ibc-compute02.surrey.ac.uk",
-  "updated": "2026-12-22 18:39:51",
+  "updated": "2026-12-22 18:43:24",
   "machine": {
     "cpus": 168,
     "load_1_5_15": [
-      123.8,
-      126.4,
-      127.5
+      109.9,
+      123.2,
+      126.3
     ],
-    "mem_available_GB": 116.5
+    "mem_available_GB": 117.0
   },
   "runs": {
     "A": {
@@ -23,17 +23,29 @@
         {
           "stage": "stage1",
           "pseudo_ions": 56600000,
-          "finished": false,
+          "finished": true,
           "threads": 64,
-          "histories": 54911700,
-          "elapsed_min": 159.0,
-          "fraction": 0.9702,
-          "remaining_h": 0.08
+          "histories": 56610000,
+          "elapsed_min": 163.9,
+          "fraction": 1.0002,
+          "yields": [
+            "total backward sputtering yield= 0.9575E+00; av. energy= 0.1065E+03 eV",
+            "backsputt. = 0.48309E+08  av.energy= 0.1066E+03 eV  yield= 0.8534E+00",
+            "backsputt. = 0.54325E+07  av.energy= 0.1058E+03 eV  yield= 0.9596E-01",
+            "backsputt. = 0.27657E+06  av.energy= 0.1031E+03 eV  yield= 0.4886E-02",
+            "backsputt. = 0.18297E+06  av.energy= 0.9937E+02 eV  yield= 0.3232E-02",
+            "backsputt. = 0.54201E+08  av.energy= 0.1065E+03 eV  yield= 0.9575E+00"
+          ]
         },
         {
           "stage": "stage2",
           "pseudo_ions": 2200000,
-          "finished": false
+          "finished": false,
+          "threads": 64,
+          "histories": 88000,
+          "elapsed_min": 0.2,
+          "fraction": 0.04,
+          "remaining_h": 0.07
         },
         {
           "stage": "stage3",
@@ -45,10 +57,10 @@
     "B": {
       "label": "calibrated physics: 5.05 eV at 14.1 deg (Chapter 6)",
       "root": "/user/HS301/jb0143/TRIDYN/dyn_local_B",
-      "state": "running",
-      "exit_code": null,
+      "state": "finished",
+      "exit_code": 0,
       "started": "2026-12-22 15:59:15",
-      "ended": null,
+      "ended": "2026-12-22 18:43:23",
       "command": "/usr/bin/python3 /user/HS301/jb0143/sindie/tridyn-reruns/run_dynamic_validation.py --tridyn /user/HS301/jb0143/TRIDYN/tridyn2022ll --root /user/HS301/jb0143/TRIDYN/dyn_local_B --threads 64 --schedule local --ions1 5.66e7 --sbe 5.05 --angle 14.1",
       "stages": [
         {
@@ -88,12 +100,19 @@
         {
           "stage": "stage3",
           "pseudo_ions": 2200000,
-          "finished": false,
+          "finished": true,
           "threads": 64,
-          "histories": 88000,
-          "elapsed_min": 0.1,
-          "fraction": 0.04,
-          "remaining_h": 0.05
+          "histories": 2200000,
+          "elapsed_min": 3.3,
+          "fraction": 1.0,
+          "yields": [
+            "total backward sputtering yield= 0.1150E+01; av. energy= 0.9795E+02 eV",
+            "backsputt. = 0.25214E+07  av.energy= 0.9796E+02 eV  yield= 0.1146E+01",
+            "backsputt. = 0.74700E+04  av.energy= 0.9470E+02 eV  yield= 0.3395E-02",
+            "backsputt. = 0.36000E+03  av.energy= 0.7311E+02 eV  yield= 0.1636E-03",
+            "backsputt. = 0.25100E+03  av.energy= 0.1043E+03 eV  yield= 0.1141E-03",
+            "backsputt. = 0.25295E+07  av.energy= 0.9795E+02 eV  yield= 0.1150E+01"
+          ]
         }
       ]
     }

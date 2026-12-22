@@ -7,3 +7,7 @@ stage1: 5.66e+07 pseudo-ions (1.35e-05 A^-2 each), 50 profiles, relx 1000
 stage1: 764.0 A^-2 with 5.66e+07 pseudo-ions ...
    TRIDYN took 64 of 64 threads, relaxing every 1020 pseudo-ions
    5.66e+05 pseudo-ions in 1.6 min: about 2.7 h for the stage at this pace
+   done in 163.9 min
+stage2: 2.2e+06 pseudo-ions (1.377e-05 A^-2 each), 10 profiles, relx 1000
+   stage2: TRIDYN relaxes every 1000 pseudo-ions (2200000 in all), takes 64 threads
+stage2: 30.3 A^-2 with 2.2e+06 pseudo-ions ...

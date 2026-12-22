@@ -1,3 +1,5 @@
 [2026-12-22 15:59:15] starting runs A, B (side by side), 64 threads each, TRIDYN /user/HS301/jb0143/TRIDYN/tridyn2022ll
 [2026-12-22 15:59:15] run A started (pid 3478212): default physics: 4.70 eV, normal incidence (Chapter 5)
 [2026-12-22 15:59:15] run B started (pid 3478213): calibrated physics: 5.05 eV at 14.1 deg (Chapter 6)
+[2026-12-22 18:43:23] run B finished (exit code 0)
+[2026-12-22 18:43:24] run B packed into results/dyn_local_B.tar.gz
