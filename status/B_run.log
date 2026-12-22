@@ -1,2 +1,9 @@
 
 [2026-12-22 15:59:15] /usr/bin/python3 /user/HS301/jb0143/sindie/tridyn-reruns/run_dynamic_validation.py --tridyn /user/HS301/jb0143/TRIDYN/tridyn2022ll --root /user/HS301/jb0143/TRIDYN/dyn_local_B --threads 64 --schedule local --ions1 5.66e7 --sbe 5.05 --angle 14.1
+stages: stage1 764.00 A^-2 at 59 keV, stage2 30.30 A^-2 at 59 to 30 keV, stage3 30.10 A^-2 at 30 keV
+surface binding energy 5.05 eV, angle of incidence 14.1 deg
+stage1: 5.66e+07 pseudo-ions (1.35e-05 A^-2 each), 50 profiles, relx 1000
+   stage1: TRIDYN relaxes every 1020 pseudo-ions (56610000 in all), takes 64 threads
+stage1: 764.0 A^-2 with 5.66e+07 pseudo-ions ...
+   TRIDYN took 64 of 64 threads, relaxing every 1020 pseudo-ions
+   5.66e+05 pseudo-ions in 1.5 min: about 2.6 h for the stage at this pace
