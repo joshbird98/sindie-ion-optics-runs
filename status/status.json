@@ -1,23 +1,23 @@
 {
   "host": "ibc-compute02.surrey.ac.uk",
-  "updated": "2026-12-22 18:43:24",
+  "updated": "2026-12-22 18:49:27",
   "machine": {
     "cpus": 168,
     "load_1_5_15": [
-      109.9,
-      123.2,
-      126.3
+      45.7,
+      76.8,
+      104.4
     ],
-    "mem_available_GB": 117.0
+    "mem_available_GB": 117.4
   },
   "runs": {
     "A": {
       "label": "default physics: 4.70 eV, normal incidence (Chapter 5)",
       "root": "/user/HS301/jb0143/TRIDYN/dyn_local_A",
-      "state": "running",
-      "exit_code": null,
+      "state": "finished",
+      "exit_code": 0,
       "started": "2026-12-22 15:59:15",
-      "ended": null,
+      "ended": "2026-12-22 18:49:26",
       "command": "/usr/bin/python3 /user/HS301/jb0143/sindie/tridyn-reruns/run_dynamic_validation.py --tridyn /user/HS301/jb0143/TRIDYN/tridyn2022ll --root /user/HS301/jb0143/TRIDYN/dyn_local_A --threads 64 --schedule local --ions1 5.66e7",
       "stages": [
         {
@@ -40,17 +40,36 @@
         {
           "stage": "stage2",
           "pseudo_ions": 2200000,
-          "finished": false,
+          "finished": true,
           "threads": 64,
-          "histories": 88000,
-          "elapsed_min": 0.2,
-          "fraction": 0.04,
-          "remaining_h": 0.07
+          "histories": 2200000,
+          "elapsed_min": 3.4,
+          "fraction": 1.0,
+          "yields": [
+            "total backward sputtering yield= 0.1028E+01; av. energy= 0.9279E+02 eV",
+            "backsputt. = 0.22584E+07  av.energy= 0.9279E+02 eV  yield= 0.1027E+01",
+            "backsputt. = 0.32380E+04  av.energy= 0.9329E+02 eV  yield= 0.1472E-02",
+            "backsputt. = 0.15700E+03  av.energy= 0.1118E+03 eV  yield= 0.7136E-04",
+            "backsputt. = 0.94000E+02  av.energy= 0.9931E+02 eV  yield= 0.4273E-04",
+            "backsputt. = 0.22619E+07  av.energy= 0.9279E+02 eV  yield= 0.1028E+01"
+          ]
         },
         {
           "stage": "stage3",
           "pseudo_ions": 2200000,
-          "finished": false
+          "finished": true,
+          "threads": 64,
+          "histories": 2200000,
+          "elapsed_min": 2.4,
+          "fraction": 1.0,
+          "yields": [
+            "total backward sputtering yield= 0.1108E+01; av. energy= 0.7735E+02 eV",
+            "backsputt. = 0.24348E+07  av.energy= 0.7736E+02 eV  yield= 0.1107E+01",
+            "backsputt. = 0.18170E+04  av.energy= 0.7151E+02 eV  yield= 0.8259E-03",
+            "backsputt. = 0.94000E+02  av.energy= 0.4341E+02 eV  yield= 0.4273E-04",
+            "backsputt. = 0.72000E+02  av.energy= 0.1180E+03 eV  yield= 0.3273E-04",
+            "backsputt. = 0.24367E+07  av.energy= 0.7735E+02 eV  yield= 0.1108E+01"
+          ]
         }
       ]
     },
