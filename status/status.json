@@ -1,14 +1,14 @@
 {
   "host": "ibc-compute02.surrey.ac.uk",
-  "updated": "2026-12-22 18:29:49",
+  "updated": "2026-12-22 18:39:51",
   "machine": {
     "cpus": 168,
     "load_1_5_15": [
-      128.4,
-      128.5,
-      128.4
+      123.8,
+      126.4,
+      127.5
     ],
-    "mem_available_GB": 116.2
+    "mem_available_GB": 116.5
   },
   "runs": {
     "A": {
@@ -25,10 +25,10 @@
           "pseudo_ions": 56600000,
           "finished": false,
           "threads": 64,
-          "histories": 51515100,
-          "elapsed_min": 149.4,
-          "fraction": 0.9102,
-          "remaining_h": 0.25
+          "histories": 54911700,
+          "elapsed_min": 159.0,
+          "fraction": 0.9702,
+          "remaining_h": 0.08
         },
         {
           "stage": "stage2",
@@ -54,22 +54,46 @@
         {
           "stage": "stage1",
           "pseudo_ions": 56600000,
-          "finished": false,
+          "finished": true,
           "threads": 64,
-          "histories": 54345600,
-          "elapsed_min": 149.2,
-          "fraction": 0.9602,
-          "remaining_h": 0.1
+          "histories": 56610000,
+          "elapsed_min": 155.5,
+          "fraction": 1.0002,
+          "yields": [
+            "total backward sputtering yield= 0.9845E+00; av. energy= 0.1374E+03 eV",
+            "backsputt. = 0.49497E+08  av.energy= 0.1375E+03 eV  yield= 0.8744E+00",
+            "backsputt. = 0.57464E+07  av.energy= 0.1367E+03 eV  yield= 0.1015E+00",
+            "backsputt. = 0.29261E+06  av.energy= 0.1306E+03 eV  yield= 0.5169E-02",
+            "backsputt. = 0.19332E+06  av.energy= 0.1283E+03 eV  yield= 0.3415E-02",
+            "backsputt. = 0.55730E+08  av.energy= 0.1374E+03 eV  yield= 0.9845E+00"
+          ]
         },
         {
           "stage": "stage2",
           "pseudo_ions": 2200000,
-          "finished": false
+          "finished": true,
+          "threads": 64,
+          "histories": 2200000,
+          "elapsed_min": 4.7,
+          "fraction": 1.0,
+          "yields": [
+            "total backward sputtering yield= 0.1060E+01; av. energy= 0.1188E+03 eV",
+            "backsputt. = 0.23192E+07  av.energy= 0.1188E+03 eV  yield= 0.1054E+01",
+            "backsputt. = 0.12134E+05  av.energy= 0.1212E+03 eV  yield= 0.5515E-02",
+            "backsputt. = 0.60000E+03  av.energy= 0.9265E+02 eV  yield= 0.2727E-03",
+            "backsputt. = 0.42200E+03  av.energy= 0.8610E+02 eV  yield= 0.1918E-03",
+            "backsputt. = 0.23323E+07  av.energy= 0.1188E+03 eV  yield= 0.1060E+01"
+          ]
         },
         {
           "stage": "stage3",
           "pseudo_ions": 2200000,
-          "finished": false
+          "finished": false,
+          "threads": 64,
+          "histories": 88000,
+          "elapsed_min": 0.1,
+          "fraction": 0.04,
+          "remaining_h": 0.05
         }
       ]
     }
