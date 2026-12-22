@@ -1,14 +1,14 @@
 {
   "host": "ibc-compute02.surrey.ac.uk",
-  "updated": "2026-12-22 16:19:19",
+  "updated": "2026-12-22 16:29:22",
   "machine": {
     "cpus": 168,
     "load_1_5_15": [
-      128.2,
-      126.0,
-      93.3
+      128.3,
+      128.0,
+      110.0
     ],
-    "mem_available_GB": 116.4
+    "mem_available_GB": 116.3
   },
   "runs": {
     "A": {
@@ -25,10 +25,10 @@
           "pseudo_ions": 56600000,
           "finished": false,
           "threads": 64,
-          "histories": 6793200,
-          "elapsed_min": 20.0,
-          "fraction": 0.12,
-          "remaining_h": 2.44
+          "histories": 10189800,
+          "elapsed_min": 29.9,
+          "fraction": 0.18,
+          "remaining_h": 2.27
         },
         {
           "stage": "stage2",
@@ -56,10 +56,10 @@
           "pseudo_ions": 56600000,
           "finished": false,
           "threads": 64,
-          "histories": 6793200,
-          "elapsed_min": 18.8,
-          "fraction": 0.12,
-          "remaining_h": 2.3
+          "histories": 10755900,
+          "elapsed_min": 29.8,
+          "fraction": 0.19,
+          "remaining_h": 2.12
         },
         {
           "stage": "stage2",
