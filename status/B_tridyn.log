@@ -1,21 +1,3 @@
- revised cutoff energy (all components)=  5.05
- option efin: ef( 1)=     5.05
- option efin: ef( 2)=     5.05
- option efin: ef( 3)=     5.05
- option efin: ef( 4)=     5.05
- option fout: idfout,iddout,idqout=  100  100   50
- option outp: depth profile output activated
- option outi: areal density output activated
- option outi: sputter yield output activated
- option outi: swelling/shrinking output activated
- option outi: surface composition output activated
- pseudoprojectile parallelization: user-defined max. nr. of threads=  64
- 
-  total nr. of pseudoprojectiles=              56610000
-  dynamic relaxation after        1020  pseudoprojectiles each
-  integral output after      566100  pseudoprojectiles each
-  depth profile output after     1132200  pseudoprojectiles each
-  log output after      566100  pseudoprojectiles each
   areal density per pseudoatom (A^-2)=  1.3495849E-05
   resulting precision parameter=  2.7116404E-05
   pseudoprojectile parallelization with          64  threads
@@ -38,3 +20,21 @@
    3396600 pseudoprojectile histories accomplished: elapsed real time=   564 s
  dynamic relaxation accomplished: elapsed real time=   564 s
  irradiation induced swelling(+)/shrinking(-)=  0.13108E+02 A
+   3962700 pseudoprojectile histories accomplished: elapsed real time=   658 s
+ dynamic relaxation accomplished: elapsed real time=   658 s
+ irradiation induced swelling(+)/shrinking(-)=  0.15253E+02 A
+   4528800 pseudoprojectile histories accomplished: elapsed real time=   752 s
+ dynamic relaxation accomplished: elapsed real time=   752 s
+ irradiation induced swelling(+)/shrinking(-)=  0.17626E+02 A
+   5094900 pseudoprojectile histories accomplished: elapsed real time=   847 s
+ dynamic relaxation accomplished: elapsed real time=   847 s
+ irradiation induced swelling(+)/shrinking(-)=  0.21078E+02 A
+   5661000 pseudoprojectile histories accomplished: elapsed real time=   941 s
+ dynamic relaxation accomplished: elapsed real time=   941 s
+ irradiation induced swelling(+)/shrinking(-)=  0.22729E+02 A
+   6227100 pseudoprojectile histories accomplished: elapsed real time=  1035 s
+ dynamic relaxation accomplished: elapsed real time=  1035 s
+ irradiation induced swelling(+)/shrinking(-)=  0.25418E+02 A
+   6793200 pseudoprojectile histories accomplished: elapsed real time=  1129 s
+ dynamic relaxation accomplished: elapsed real time=  1129 s
+ irradiation induced swelling(+)/shrinking(-)=  0.27020E+02 A
